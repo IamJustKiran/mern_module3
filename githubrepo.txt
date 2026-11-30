@@ -1,0 +1,9 @@
+$ curl -s https://api.github.com/repos/iamjustkiran/expressBookReview | grep -E '"full_name"|"fork"|"parent"' -A 2
+  "full_name": "iamjustkiran/expressBookReview",
+  "private": false,
+  "fork": true,
+  "parent": {
+    "id": 476926234,
+    "node_id": "R_kgDOHG19Gg",
+    "name": "expressBookReview",
+    "full_name": "ibm-developer-skills-network/expressBookReview",}
